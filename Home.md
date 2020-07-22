@@ -14,7 +14,7 @@ Esse projeto foi desenvolvido com auxílio de um curso básico na plataforma Ude
 * Editar todos os Grupos e seus atributos;
 * Excluir um Grupo, e/ou seus artistas e/ou suas músicas.
 
-# Atributos:
+# Atributos
 
 * Grupo:
   * Nome;
