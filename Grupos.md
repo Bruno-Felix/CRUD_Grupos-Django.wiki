@@ -1,6 +1,4 @@
-# Best New Female Artist:
-
-## Auxílio de Uso:
+# Auxílio de Uso:
 
 ### (G)I-DLE 
 
@@ -25,8 +23,8 @@ Nome do Grupo: IZ*ONE
 
 Debut do Grupo: 2018-10-29
 
-Resumo do Grupo: É um grupo feminino nipo-sul-coreano, composto por doze integrantes, formado através do reality show de sobrevivência Produce 48(Produce 101 em parceria com o grupo japonês AKB48), no canal de televisão Mnet.
-
+Resumo do Grupo: 
+É um grupo feminino nipo-sul-coreano, composto por doze integrantes, formado através do reality show de sobrevivência Produce 48(Produce 101 em parceria com o grupo japonês AKB48), no canal de televisão Mnet.
 IZ*ONE estreiou com seu primeiro Extended play, Color*Iz com "La Vie en Rose" como faixa título de debut.
 ```
 
@@ -56,12 +54,7 @@ Número de Deslikes: 12000
 
 **Todas as músicas do grupo**: [Musicas Loona](https://pt.wikipedia.org/wiki/Loona_(grupo)#Singles) 
 
-
-
-
-
-
-
+# Best New Female Artist:
 
 ## Grupos:
 
