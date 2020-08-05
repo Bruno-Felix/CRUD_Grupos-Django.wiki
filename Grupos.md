@@ -1,18 +1,23 @@
 # Auxílio de Uso:
 
-### (G)I-DLE 
+## (G)I-DLE 
 
 **Status**: Está completo
 
 **Dica de Uso**: Editar e Excluir grupo, artistas e músicas
 
-### Everglow 
+**Músicas no YouTube**: [(G)I-DLE Youtube](https://www.youtube.com/channel/UCritGVo7pLJLUS8wEu32vow)
+
+## Everglow 
 
 **Status**: Está completo
 
 **Dica de Uso**: Editar e Excluir grupo, artistas e músicas
 
-### IZ*ONE
+**Músicas no YouTube**: [Everglow Youtube](https://www.youtube.com/channel/UCVXzBnzP5i5W-3snrxu8kfg)
+
+
+## IZ*ONE
 
 **Status**: Grupo não criado
 
@@ -27,8 +32,9 @@ Resumo do Grupo:
 É um grupo feminino nipo-sul-coreano, composto por doze integrantes, formado através do reality show de sobrevivência Produce 48(Produce 101 em parceria com o grupo japonês AKB48), no canal de televisão Mnet.
 IZ*ONE estreiou com seu primeiro Extended play, Color*Iz com "La Vie en Rose" como faixa título de debut.
 ```
+**Músicas no YouTube**: [IZ*ONE Youtube](https://www.youtube.com/channel/UCe_oTYByLWQYCUmgmOMU_xw)
 
-### Loona
+## Loona
 
 **Status**: Somente Grupo Criado
 
@@ -52,13 +58,11 @@ Número de Deslikes: 12000
 ```
 **Link da Música no YouTube**: [MV Butterfly](https://www.youtube.com/watch?v=XEOCbFJjRw0)
 
-**Todas as músicas do grupo**: [Musicas Loona](https://pt.wikipedia.org/wiki/Loona_(grupo)#Singles) 
+**Músicas no Youtube**: [Loona Youtube](https://www.youtube.com/channel/UCOJplhB0wGQWv9OuRmMT-4g) 
 
 # Best New Female Artist:
 
-## Grupos:
-
-### MAMA 2018:
+## MAMA 2018:
 * NATURE;
 * GWSN;
 * **IZ*ONE, Vencedor**;
@@ -66,8 +70,7 @@ Número de Deslikes: 12000
 * LOONA;
 * fromis_9;
 
-### MAMA 2019:
-
+## MAMA 2019:
 * BVNDIT
 * Cherry Bullet
 * EVERGLOW
